@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run LIMITLESS (gdb / MinGW)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/MikasaLimitless.exe",
+      "cwd": "${workspaceFolder}/build",
+      "MIMode": "gdb",
+      "preLaunchTask": "Build"
+    }
+  ]
+}

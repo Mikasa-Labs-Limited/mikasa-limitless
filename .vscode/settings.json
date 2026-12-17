@@ -1,0 +1,13 @@
+{
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.configureOnOpen": true,
+  "C_Cpp.default.cppStandard": "c++17",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#030A2A",
+    "titleBar.activeForeground": "#CDD6E4",
+    "activityBar.background": "#020618",
+    "activityBar.activeBorder": "#1E6EFF",
+    "statusBar.background": "#0A1EA0",
+    "statusBar.foreground": "#F5F8FF"
+  }
+}
