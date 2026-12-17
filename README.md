@@ -17,3 +17,8 @@ Open this folder in VS Code, then:
 WASD / Arrows move | SPACE fire | P pause | ESC quit
 
 Collect the **M** orbs for 8 seconds of LIMITLESS mode (triple shot, rapid fire).
+# LIMITLESS
+
+A fast arcade space shooter built with C++ and raylib, by Mikasa Labs Limited.
+
+Move: WASD / Arrows | Fire: Space | Pause: P
